@@ -1974,6 +1974,11 @@
       "description": "Looking for your next flight? Search and compare flights directly in Grok with Trip.com! Whether you have specific dates in mind or flexible travel plans, explore fares and find a flight that fits your schedule and budget."
     },
     {
+      "name": "tziroi",
+      "source": "third_party/tziroi",
+      "description": "Find Greek companies by name, VAT number or GEMI number. Check public filings and compare annual turnover and net profit in euros. Read-only, no sign-in required."
+    },
+    {
       "name": "upsmith",
       "source": "third_party/upsmith",
       "description": "UpSmith runs AI agents for home-services shops (HVAC, plumbing, electrical). This plugin lets shop owners and staff use Grok to operate their UpSmith agents."

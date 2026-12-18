@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tziroi": {
+      "type": "http",
+      "url": "https://tziroi.gr/api/mcp"
+    }
+  }
+}
