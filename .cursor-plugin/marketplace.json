@@ -1,0 +1,18 @@
+{
+  "name": "tziroi-gr",
+  "owner": {
+    "name": "Humanlike AI",
+    "email": "info@tziroi.gr"
+  },
+  "metadata": {
+    "description": "Greek company research with Tziroi.gr",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "tziroi",
+      "source": "./plugins/tziroi",
+      "description": "Find Greek companies by name, VAT number or GEMI number. Check public filings and compare annual turnover and net profit in euros. Read-only, no sign-in required."
+    }
+  ]
+}

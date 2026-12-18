@@ -1,0 +1,36 @@
+{
+  "name": "tziroi",
+  "displayName": "Tziroi.gr",
+  "version": "0.1.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Find Greek companies by name, VAT number or GEMI number. Check public filings and compare annual turnover and net profit in euros. Read-only, no sign-in required.",
+  "author": {
+    "name": "Humanlike AI",
+    "email": "info@tziroi.gr"
+  },
+  "homepage": "https://tziroi.gr",
+  "repository": "https://github.com/mmkontis/tziroi-cursor-plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "Tziroi.gr",
+    "Greek companies",
+    "GEMI",
+    "ΓΕΜΗ",
+    "ΑΦΜ",
+    "τζίρος",
+    "turnover",
+    "company filings",
+    "MCP"
+  ],
+  "category": "integrations",
+  "tags": [
+    "greece",
+    "company-research",
+    "finance",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
