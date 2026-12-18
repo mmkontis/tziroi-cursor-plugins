@@ -10,7 +10,7 @@ Look up Greek companies in the General Commercial Registry (GEMI), open their pu
 
 ## Connection
 
-The plugin uses the [public MCP server](https://registry.modelcontextprotocol.io/v0.1/servers/gr.tziroi%2Fmcp/versions/latest) over Streamable HTTP at `https://tziroi.gr/api/mcp`. This endpoint performs read-only lookups without an account or API key. To configure it manually, copy the `tziroi` entry from [mcp.json](mcp.json) into your MCP configuration.
+The plugin uses the [public MCP server](https://registry.modelcontextprotocol.io/v0.1/servers/gr.tziroi%2Fmcp/versions/latest) over Streamable HTTP at `https://tziroi.gr/api/mcp`. Guests get five distinct read-only lookups per day. The allowance resets at midnight in Athens. For more, follow the sign-in link returned by the tool. Enter the email code only on Tziroi.gr. To configure it manually, copy the `tziroi` entry from [mcp.json](mcp.json) into your MCP configuration.
 
 Queries go to Tziroi.gr. Send only public company identifiers and search terms. Keep private notes and credentials out of queries.
 

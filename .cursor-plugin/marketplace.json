@@ -6,13 +6,13 @@
   },
   "metadata": {
     "description": "Greek company research with Tziroi.gr",
-    "version": "0.1.0"
+    "version": "0.2.1"
   },
   "plugins": [
     {
       "name": "tziroi",
       "source": "./plugins/tziroi",
-      "description": "Find Greek companies by name, VAT number or GEMI number. Check public filings and compare annual turnover and net profit in euros. Read-only, no sign-in required."
+      "description": "Find Greek companies by name, VAT number or GEMI number. Check public filings and compare annual turnover and net profit in euros. Five guest lookups daily. Sign in for more."
     }
   ]
 }
